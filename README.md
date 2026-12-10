@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/alfian-triadi/mst-blitz/rank.svg)
 ![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/alfian-triadi/mst-blitz/reward.svg)
 
-Entry for the [make.fun](https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+Entry for the [make.fun](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 bounty "Minimum Spanning Tree Blitz: Fastest Solver Wins".
 
 `main.py` (Python 3.13, standard library only) reads the graph from the
